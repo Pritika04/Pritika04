@@ -40,6 +40,6 @@ More soon! :)
 
 Always happy to meet fellow builders, curious minds, and people with ideas they're excited about.
 
-[LinkedIn](https://www.linkedin.com/in/pritika-aggarwal) · [Email](mailto:pa28@illinois.edu)
+[LinkedIn](https://www.linkedin.com/in/pritika-aggarwal) · [Email](mailto:pa28@illinois.edu) · [X](https://x.com/pr77356)
 
 *Built with curiosity, a little chaos, and probably too much caffeine.* ☕
